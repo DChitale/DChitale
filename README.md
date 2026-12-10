@@ -1,4 +1,4 @@
-![banner](https://github.com/DChitale/DChitale/blob/main/assets/git.png)
+![banner](https://raw.githubusercontent.com/DChitale/DChitale/refs/heads/main/assets/banner.jpg)
 
 
 
